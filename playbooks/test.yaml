@@ -1,0 +1,15 @@
+---
+- name: Test
+  hosts: machine-01
+  remote_user: root
+
+  tasks:
+    - name: ファイルを作ってみよう
+      ansible.builtin.file:
+        path: /etc/hello.txt
+        state: touch
+        
+    - name: ファイルに書き込んでみよう
+      ansible.builtin.lineinfile:
+        path: /etc/hello.txt
+        line: "hello world"

@@ -1,0 +1,3 @@
+#!/bin/bash
+docker run -d --name machine-01 "ubuntu:22.04" "sleep" "infinity"
+
